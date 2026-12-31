@@ -1,0 +1,24 @@
+.combat-chronicle .window-content { padding: 0.5rem; overflow: auto; display: flex; flex-direction: column; gap: 0.4rem; }
+.combat-chronicle .cc-head { display: flex; justify-content: space-between; gap: 0.5rem; align-items: flex-start; flex-wrap: wrap; }
+.combat-chronicle .cc-sub { font-size: 0.8em; opacity: 0.75; }
+.combat-chronicle .cc-buttons { display: flex; gap: 0.3rem; flex-wrap: wrap; }
+.combat-chronicle .cc-buttons button, .combat-chronicle .cc-empty button { width: auto; flex: 0 0 auto; }
+.combat-chronicle .cc-tabs { display: flex; gap: 0.25rem; border-bottom: 1px solid var(--color-border-light-tertiary, #888); }
+.combat-chronicle .cc-tab { padding: 0.25rem 0.7rem; cursor: pointer; border-radius: 4px 4px 0 0; }
+.combat-chronicle .cc-tab.active { font-weight: bold; background: rgba(128, 128, 128, 0.25); }
+.combat-chronicle .cc-body { flex: 1; overflow-y: auto; min-height: 0; }
+.combat-chronicle h4 { margin: 0.6rem 0 0.2rem; border-bottom: 1px solid rgba(128, 128, 128, 0.4); }
+.combat-chronicle .cc-events { list-style: none; margin: 0; padding: 0; }
+.combat-chronicle .cc-ev { display: flex; gap: 0.5rem; padding: 2px 4px; border-radius: 3px; align-items: flex-start; }
+.combat-chronicle .cc-ev:hover { background: rgba(128, 128, 128, 0.15); }
+.combat-chronicle .cc-ev.hl { background: rgba(255, 200, 0, 0.18); }
+.combat-chronicle .cc-ev.secret { opacity: 0.7; }
+.combat-chronicle .cc-ev .t { font-family: monospace; opacity: 0.6; flex: 0 0 3.2em; }
+.combat-chronicle .cc-ev .txt { flex: 1; }
+.combat-chronicle .cc-ev .act { display: flex; gap: 0.4rem; opacity: 0; }
+.combat-chronicle .cc-ev:hover .act { opacity: 1; }
+.combat-chronicle .cc-none, .combat-chronicle .cc-empty { opacity: 0.6; padding: 1rem; text-align: center; }
+.combat-chronicle .cc-note { font-size: 0.9em; opacity: 0.85; }
+.combat-chronicle .cc-pre { white-space: pre-wrap; font-size: 0.85em; }
+.combat-chronicle .cc-prompt { width: 100%; font-family: monospace; font-size: 0.8em; margin-top: 0.4rem; }
+.cc-open { margin: 0.25rem 0; width: 100%; }

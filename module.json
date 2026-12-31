@@ -1,0 +1,43 @@
+{
+  "id": "combat-chronicle",
+  "title": "Combat Chronicle",
+  "description": "Records everything that happens in a D&D 5e combat (map, movement, targeting, actions, damage, conditions, resources) turn by turn, and exports it as a journal, Markdown/JSON, and a ready-to-paste prompt for Claude to write the battle summary.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "MartynasVasiliauskas",
+      "url": "https://github.com/MartynasVasiliauskas"
+    }
+  ],
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14.367"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "5.0.0",
+          "verified": "5.3.3"
+        }
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "styles": ["styles/combat-chronicle.css"],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/MartynasVasiliauskas/foundry-combat-chronicle",
+  "manifest": "https://github.com/MartynasVasiliauskas/foundry-combat-chronicle/releases/latest/download/module.json",
+  "download": "https://github.com/MartynasVasiliauskas/foundry-combat-chronicle/releases/latest/download/module.zip",
+  "bugs": "https://github.com/MartynasVasiliauskas/foundry-combat-chronicle/issues",
+  "readme": "https://github.com/MartynasVasiliauskas/foundry-combat-chronicle#readme",
+  "license": "https://github.com/MartynasVasiliauskas/foundry-combat-chronicle/blob/main/LICENSE"
+}

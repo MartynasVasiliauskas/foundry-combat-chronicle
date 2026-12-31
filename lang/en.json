@@ -1,0 +1,8 @@
+{
+  "COMBAT_CHRONICLE": {
+    "NoCombat": "There is no combat. Create one in the Combat Tracker first.",
+    "NoLog": "This combat is not being recorded.",
+    "Start": "Start recording",
+    "Tab": { "timeline": "Timeline", "player": "Player view", "prompt": "Claude prompt" }
+  }
+}
