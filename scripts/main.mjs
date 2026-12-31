@@ -23,6 +23,7 @@ Hooks.once("init", () => {
 });
 
 Hooks.once("ready", async () => {
+  R.registerSocket();
   await R.resume();
   const api = { openPanel, logs: R.logs, startLog: R.startLog, finishLog: R.finishLog, promptParts, shareMarkdown, gmMarkdown };
   game.modules.get(MODULE_ID).api = api;

@@ -15,6 +15,8 @@ At the end of the fight it creates a **journal entry** with four pages: a player
 
 Written for Foundry VTT **v14 (build 367)** and dnd5e **5.3.3**. The pure logic has unit tests (`tests/`). The Foundry-facing code has not yet been run in a live world, so please report anything that behaves differently.
 
+> **Server host / DM?** See the step-by-step [DM guide](DM-GUIDE.md) for installing, a test checklist and what to send back if something breaks.
+
 ## Install (for the GM / server host)
 
 1. In Foundry, open **Add-on Modules > Install Module**.

@@ -354,6 +354,25 @@ function attackerFor(user, combat) {
   return combat.combatants.find(c => c.players?.some(u => u.id === user.id)) ?? cur ?? null;
 }
 
+/**
+ * targetToken fires only on the client that clicked. Players' clicks therefore reach the GM
+ * through this socket message; the active GM handles them in onTarget like its own.
+ */
+const SOCKET = `module.${MODULE_ID}`;
+
+export function registerSocket() {
+  game.socket?.on(SOCKET, data => {
+    if (!gm() || data?.kind !== "target") return;
+    const user = game.users.get(data.userId);
+    if (user) onTarget(user, { id: data.tokenId }, !!data.targeted);
+  });
+}
+
+export function relayTarget(user, token, targeted) {
+  if (!user || user.isGM || user.id !== game.user?.id) return;
+  game.socket?.emit(SOCKET, { kind: "target", userId: user.id, tokenId: token?.document?.id ?? token?.id, targeted: !!targeted });
+}
+
 function onTarget(user, token, targeted) {
   if (!gm() || !targeted) return;
   const hit = combatantByToken(token?.document?.id ?? token?.id);
@@ -638,7 +657,10 @@ export function registerRecorderHooks() {
   Hooks.on("deleteCombatant", onDeleteCombatant);
 
   Hooks.on("moveToken", onMove);
-  Hooks.on("targetToken", onTarget);
+  Hooks.on("targetToken", (user, token, targeted) => {
+    if (gm()) onTarget(user, token, targeted);
+    else relayTarget(user, token, targeted);
+  });
   Hooks.on("createChatMessage", onMessage);
 
   Hooks.on("updateActor", onUpdateActor);
