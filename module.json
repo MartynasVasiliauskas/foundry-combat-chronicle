@@ -2,7 +2,7 @@
   "id": "combat-chronicle",
   "title": "Combat Chronicle",
   "description": "Records everything that happens in a D&D 5e combat (map, movement, targeting, actions, damage, conditions, resources) turn by turn, and exports it as a journal, Markdown/JSON, and a ready-to-paste prompt for Claude to write the battle summary.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "authors": [
     {
       "name": "MartynasVasiliauskas",
